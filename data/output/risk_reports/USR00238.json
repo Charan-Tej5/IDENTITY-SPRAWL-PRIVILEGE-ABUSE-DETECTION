@@ -1,0 +1,27 @@
+{
+  "user_id": "USR00238",
+  "username": "robert.martinez",
+  "risk_level": "MEDIUM",
+  "risk_score": 50,
+  "findings": [
+    {
+      "finding": "PRIVILEGED_ROLE_NO_ACTIVITY",
+      "details": "Privileged role holder has not logged in for 26 days",
+      "severity": "HIGH",
+      "recommendation": "Audit necessity of administrator privileges for inactive user"
+    },
+    {
+      "finding": "CROSS_DEPT_ACCESS",
+      "details": "Accessed resource outside typical department profile",
+      "severity": "MEDIUM",
+      "recommendation": "Investigate if department role duties changed or access is unauthorized"
+    }
+  ],
+  "confidence": 0.92,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Helpdesk access control audit queue (Standard SLA: 3 days)"
+}

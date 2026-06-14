@@ -1,0 +1,21 @@
+{
+  "user_id": "USR00074",
+  "username": "mark.he",
+  "risk_level": "LOW",
+  "risk_score": 34,
+  "findings": [
+    {
+      "finding": "SOD_VIOLATION",
+      "details": "Segregation of duties violations detected: AWS_IAM_AND_SIEM_ACCESS",
+      "severity": "HIGH",
+      "recommendation": "Audit conflicting accesses and separate approval/execution privileges"
+    }
+  ],
+  "confidence": 0.9,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

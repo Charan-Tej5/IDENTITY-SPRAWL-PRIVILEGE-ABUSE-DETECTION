@@ -1,0 +1,42 @@
+{
+  "user_id": "USR00088",
+  "username": "william.jang",
+  "risk_level": "HIGH",
+  "risk_score": 68,
+  "findings": [
+    {
+      "finding": "STALE_PRIVILEGED_ACCOUNT",
+      "details": "Privileged admin account inactive for 36 days",
+      "severity": "HIGH",
+      "recommendation": "Disable account or perform immediate access review with manager"
+    },
+    {
+      "finding": "OVER_PRIVILEGED",
+      "details": "User has access to 4 systems (median for role is 2.0)",
+      "severity": "MEDIUM",
+      "recommendation": "Revoke unused systems and implement least privilege access"
+    },
+    {
+      "finding": "PRIVILEGED_ROLE_NO_ACTIVITY",
+      "details": "Privileged role holder has not logged in for 36 days",
+      "severity": "HIGH",
+      "recommendation": "Audit necessity of administrator privileges for inactive user"
+    },
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "40.0% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    }
+  ],
+  "confidence": 0.95,
+  "suggested_actions": [
+    "Contact HR to confirm employment/contract status",
+    "If employee is inactive or terminated, revoke all systems access immediately",
+    "Disable Okta and Active Directory credentials pending review",
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Security manager review required within 24 hours"
+}

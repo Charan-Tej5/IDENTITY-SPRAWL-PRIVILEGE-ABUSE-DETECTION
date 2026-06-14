@@ -1,0 +1,33 @@
+{
+  "user_id": "USR00015",
+  "username": "sophia.white",
+  "risk_level": "HIGH",
+  "risk_score": 66,
+  "findings": [
+    {
+      "finding": "PRIVILEGED_ROLE_NO_ACTIVITY",
+      "details": "Privileged role holder has not logged in for 24 days",
+      "severity": "HIGH",
+      "recommendation": "Audit necessity of administrator privileges for inactive user"
+    },
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "33.3% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    },
+    {
+      "finding": "SOD_VIOLATION",
+      "details": "Segregation of duties violations detected: AWS_IAM_AND_SIEM_ACCESS, Azure_AD_AND_SIEM_ACCESS, Okta_AND_ADMIN_SYS_ACCESS",
+      "severity": "HIGH",
+      "recommendation": "Audit conflicting accesses and separate approval/execution privileges"
+    }
+  ],
+  "confidence": 0.94,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Security manager review required within 24 hours"
+}

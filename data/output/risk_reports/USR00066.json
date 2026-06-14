@@ -1,0 +1,27 @@
+{
+  "user_id": "USR00066",
+  "username": "ronald.martin",
+  "risk_level": "LOW",
+  "risk_score": 38,
+  "findings": [
+    {
+      "finding": "CROSS_DEPT_ACCESS",
+      "details": "Accessed resource outside typical department profile",
+      "severity": "MEDIUM",
+      "recommendation": "Investigate if department role duties changed or access is unauthorized"
+    },
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "60.0% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    }
+  ],
+  "confidence": 0.9,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

@@ -1,0 +1,27 @@
+{
+  "user_id": "USR00275",
+  "username": "meera.martinez",
+  "risk_level": "HIGH",
+  "risk_score": 61,
+  "findings": [
+    {
+      "finding": "STALE_PRIVILEGED_ACCOUNT",
+      "details": "Privileged power-user account inactive for 33 days",
+      "severity": "HIGH",
+      "recommendation": "Disable account or perform immediate access review with manager"
+    },
+    {
+      "finding": "PRIVILEGED_ROLE_NO_ACTIVITY",
+      "details": "Privileged role holder has not logged in for 33 days",
+      "severity": "HIGH",
+      "recommendation": "Audit necessity of administrator privileges for inactive user"
+    }
+  ],
+  "confidence": 0.94,
+  "suggested_actions": [
+    "Contact HR to confirm employment/contract status",
+    "If employee is inactive or terminated, revoke all systems access immediately",
+    "Disable Okta and Active Directory credentials pending review"
+  ],
+  "next_escalation": "Security manager review required within 24 hours"
+}

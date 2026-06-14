@@ -1,0 +1,19 @@
+{
+  "user_id": "USR00049",
+  "username": "thomas.kang",
+  "risk_level": "LOW",
+  "risk_score": 27,
+  "findings": [
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "100.0% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    }
+  ],
+  "confidence": 0.89,
+  "suggested_actions": [
+    "No immediate action required; maintain standard monitoring"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

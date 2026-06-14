@@ -1,0 +1,19 @@
+{
+  "user_id": "USR00269",
+  "username": "priya.lim",
+  "risk_level": "LOW",
+  "risk_score": 4,
+  "findings": [
+    {
+      "finding": "CSUITE_ROLE_EXCEPTION",
+      "details": "User is executive leadership (Executive) \u2014 broad access patterns are expected",
+      "severity": "INFORMATIONAL",
+      "recommendation": "Confirm active employment status and verify administrative bounds periodically"
+    }
+  ],
+  "confidence": 0.86,
+  "suggested_actions": [
+    "No immediate action required; maintain standard monitoring"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

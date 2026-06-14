@@ -1,0 +1,27 @@
+{
+  "user_id": "USR00092",
+  "username": "charles.sullivan",
+  "risk_level": "LOW",
+  "risk_score": 15,
+  "findings": [
+    {
+      "finding": "CROSS_DEPT_ACCESS",
+      "details": "Accessed resource outside typical department profile",
+      "severity": "INFORMATIONAL",
+      "recommendation": "Verify privilege scope with security oversight, typical for executive leadership"
+    },
+    {
+      "finding": "CSUITE_ROLE_EXCEPTION",
+      "details": "User is executive leadership (Executive) \u2014 broad access patterns are expected",
+      "severity": "INFORMATIONAL",
+      "recommendation": "Confirm active employment status and verify administrative bounds periodically"
+    }
+  ],
+  "confidence": 0.87,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

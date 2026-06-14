@@ -1,0 +1,25 @@
+{
+  "user_id": "USR00135",
+  "username": "pooja.murphy",
+  "risk_level": "LOW",
+  "risk_score": 13,
+  "findings": [
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "33.3% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    },
+    {
+      "finding": "CSUITE_ROLE_EXCEPTION",
+      "details": "User is executive leadership (Director) \u2014 broad access patterns are expected",
+      "severity": "INFORMATIONAL",
+      "recommendation": "Confirm active employment status and verify administrative bounds periodically"
+    }
+  ],
+  "confidence": 0.87,
+  "suggested_actions": [
+    "No immediate action required; maintain standard monitoring"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

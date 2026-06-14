@@ -1,0 +1,27 @@
+{
+  "user_id": "USR00197",
+  "username": "kevin.white",
+  "risk_level": "MEDIUM",
+  "risk_score": 44,
+  "findings": [
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "40.0% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    },
+    {
+      "finding": "SOD_VIOLATION",
+      "details": "Segregation of duties violations detected: Okta_AND_ADMIN_SYS_ACCESS",
+      "severity": "HIGH",
+      "recommendation": "Audit conflicting accesses and separate approval/execution privileges"
+    }
+  ],
+  "confidence": 0.91,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Helpdesk access control audit queue (Standard SLA: 3 days)"
+}

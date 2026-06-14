@@ -1,0 +1,27 @@
+{
+  "user_id": "USR00298",
+  "username": "joseph.miller",
+  "risk_level": "MEDIUM",
+  "risk_score": 47,
+  "findings": [
+    {
+      "finding": "CROSS_DEPT_ACCESS",
+      "details": "Accessed resource outside typical department profile",
+      "severity": "MEDIUM",
+      "recommendation": "Investigate if department role duties changed or access is unauthorized"
+    },
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "75.0% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    }
+  ],
+  "confidence": 0.92,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Helpdesk access control audit queue (Standard SLA: 3 days)"
+}

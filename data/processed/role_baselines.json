@@ -1,0 +1,986 @@
+{
+  "Administrator|Compliance": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.927960727138337,
+    "days_inactive_median": 22.5,
+    "days_inactive_std": 18.82810012978884,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3270334741766848
+  },
+  "Administrator|Engineering": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.5477225575051661,
+    "days_inactive_median": 51.0,
+    "days_inactive_std": 19.1049731745428,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.3587961731645852
+  },
+  "Administrator|Executive": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5776599725577716,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.785819499319548,
+    "off_hours_ratio_median": 0.41666666666666663,
+    "off_hours_ratio_std": 0.33771163038773966
+  },
+  "Administrator|Finance": {
+    "system_count_median": 1.0,
+    "system_count_std": 0.5,
+    "days_inactive_median": 43.0,
+    "days_inactive_std": 17.89553016817328,
+    "off_hours_ratio_median": 0.375,
+    "off_hours_ratio_std": 0.3227486121839514
+  },
+  "Administrator|HR": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.3486439781165913,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.845794641436456,
+    "off_hours_ratio_median": 0.45,
+    "off_hours_ratio_std": 0.3172755080164833
+  },
+  "Administrator|IT": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.0,
+    "days_inactive_median": 26.0,
+    "days_inactive_std": 15.169629100898398,
+    "off_hours_ratio_median": 0.16666666666666666,
+    "off_hours_ratio_std": 0.338320534868526
+  },
+  "Administrator|Marketing": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.5,
+    "days_inactive_median": 24.0,
+    "days_inactive_std": 17.858238061652855,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.1577474540500076
+  },
+  "Administrator|Sales": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.9235384061671346,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 14.046351839534706,
+    "off_hours_ratio_median": 0.2,
+    "off_hours_ratio_std": 0.4125799585804214
+  },
+  "Administrator|Security": {
+    "system_count_median": 1.0,
+    "system_count_std": 1.7130311749794902,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 18.367194414094964,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3130595349153794
+  },
+  "Analyst|Compliance": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.1547005383792515,
+    "days_inactive_median": 16.0,
+    "days_inactive_std": 13.527749258468683,
+    "off_hours_ratio_median": 0.0,
+    "off_hours_ratio_std": 0.19245008972987526
+  },
+  "Analyst|Engineering": {
+    "system_count_median": 2.0,
+    "system_count_std": 2.3094010767585034,
+    "days_inactive_median": 49.0,
+    "days_inactive_std": 8.54400374531753,
+    "off_hours_ratio_median": 0.6,
+    "off_hours_ratio_std": 0.3968626966596886
+  },
+  "Analyst|Finance": {
+    "system_count_median": 1.0,
+    "system_count_std": 2.886751345948129,
+    "days_inactive_median": 38.0,
+    "days_inactive_std": 9.865765724632496,
+    "off_hours_ratio_median": 0.0,
+    "off_hours_ratio_std": 0.19245008972987526
+  },
+  "Analyst|HR": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.3486439781165913,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.845794641436456,
+    "off_hours_ratio_median": 0.45,
+    "off_hours_ratio_std": 0.3172755080164833
+  },
+  "Analyst|Legal": {
+    "system_count_median": 2.5,
+    "system_count_std": 1.2043875831929896,
+    "days_inactive_median": 37.0,
+    "days_inactive_std": 13.35668742245243,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.30913295976519034
+  },
+  "Analyst|Marketing": {
+    "system_count_median": 2.0,
+    "system_count_std": 2.886751345948129,
+    "days_inactive_median": 39.0,
+    "days_inactive_std": 8.962886439832502,
+    "off_hours_ratio_median": 0.2,
+    "off_hours_ratio_std": 0.46188021535170065
+  },
+  "Analyst|Sales": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5275252316519468,
+    "days_inactive_median": 48.0,
+    "days_inactive_std": 23.388031127053,
+    "off_hours_ratio_median": 0.0,
+    "off_hours_ratio_std": 0.5773502691896258
+  },
+  "Analyst|Security": {
+    "system_count_median": 1.5,
+    "system_count_std": 0.5773502691896257,
+    "days_inactive_median": 39.0,
+    "days_inactive_std": 22.051077071199945,
+    "off_hours_ratio_median": 0.3666666666666667,
+    "off_hours_ratio_std": 0.12583057392117916
+  },
+  "Analyst|Support": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.2583057392117916,
+    "days_inactive_median": 13.5,
+    "days_inactive_std": 19.771612647092464,
+    "off_hours_ratio_median": 0.0,
+    "off_hours_ratio_std": 0.375
+  },
+  "Architect|Compliance": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.927960727138337,
+    "days_inactive_median": 22.5,
+    "days_inactive_std": 18.82810012978884,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3270334741766848
+  },
+  "Architect|Engineering": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.0,
+    "days_inactive_median": 12.0,
+    "days_inactive_std": 11.590225767142474,
+    "off_hours_ratio_median": 0.16666666666666666,
+    "off_hours_ratio_std": 0.3469443332443555
+  },
+  "Architect|Executive": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5776599725577716,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.785819499319548,
+    "off_hours_ratio_median": 0.41666666666666663,
+    "off_hours_ratio_std": 0.33771163038773966
+  },
+  "Architect|Finance": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5470401847829724,
+    "days_inactive_median": 34.0,
+    "days_inactive_std": 16.992449303538717,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2738900157741073
+  },
+  "Architect|HR": {
+    "system_count_median": 1.0,
+    "system_count_std": 1.5,
+    "days_inactive_median": 22.5,
+    "days_inactive_std": 18.266545011760343,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.5
+  },
+  "Architect|IT": {
+    "system_count_median": 3.0,
+    "system_count_std": 1.0,
+    "days_inactive_median": 6.0,
+    "days_inactive_std": 13.613718571108091,
+    "off_hours_ratio_median": 0.0,
+    "off_hours_ratio_std": 0.5773502691896258
+  },
+  "Architect|Legal": {
+    "system_count_median": 2.5,
+    "system_count_std": 1.2043875831929896,
+    "days_inactive_median": 37.0,
+    "days_inactive_std": 13.35668742245243,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.30913295976519034
+  },
+  "Architect|Marketing": {
+    "system_count_median": 1.0,
+    "system_count_std": 0.5163977794943223,
+    "days_inactive_median": 22.0,
+    "days_inactive_std": 20.471117865584834,
+    "off_hours_ratio_median": 0.30952380952380953,
+    "off_hours_ratio_std": 0.24624350845716528
+  },
+  "Architect|Sales": {
+    "system_count_median": 4.0,
+    "system_count_std": 1.1547005383792515,
+    "days_inactive_median": 14.0,
+    "days_inactive_std": 13.576941236277534,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.3469443332443554
+  },
+  "Architect|Support": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5719582155957412,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 17.882290563277227,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.3047132195997253
+  },
+  "Coordinator|Compliance": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.927960727138337,
+    "days_inactive_median": 22.5,
+    "days_inactive_std": 18.82810012978884,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3270334741766848
+  },
+  "Coordinator|Engineering": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.251599961271247,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 16.83818964562022,
+    "off_hours_ratio_median": 0.2,
+    "off_hours_ratio_std": 0.2854813979702829
+  },
+  "Coordinator|Executive": {
+    "system_count_median": 1.0,
+    "system_count_std": 0.5773502691896257,
+    "days_inactive_median": 15.0,
+    "days_inactive_std": 4.509249752822894,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.25
+  },
+  "Coordinator|Finance": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5275252316519465,
+    "days_inactive_median": 25.0,
+    "days_inactive_std": 23.0,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.14433756729740643
+  },
+  "Coordinator|HR": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.3486439781165913,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.845794641436456,
+    "off_hours_ratio_median": 0.45,
+    "off_hours_ratio_std": 0.3172755080164833
+  },
+  "Coordinator|Legal": {
+    "system_count_median": 2.5,
+    "system_count_std": 1.2043875831929896,
+    "days_inactive_median": 37.0,
+    "days_inactive_std": 13.35668742245243,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.30913295976519034
+  },
+  "Coordinator|Marketing": {
+    "system_count_median": 2.5,
+    "system_count_std": 1.7888543819998317,
+    "days_inactive_median": 39.5,
+    "days_inactive_std": 12.357184145265457,
+    "off_hours_ratio_median": 0.45,
+    "off_hours_ratio_std": 0.44907311951024925
+  },
+  "Coordinator|Operations": {
+    "system_count_median": 3.0,
+    "system_count_std": 1.5275252316519468,
+    "days_inactive_median": 33.0,
+    "days_inactive_std": 11.015141094572202,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.5
+  },
+  "Coordinator|Sales": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.6296975113482328,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 17.31771422002487,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.34680165737696234
+  },
+  "Coordinator|Security": {
+    "system_count_median": 3.0,
+    "system_count_std": 1.5,
+    "days_inactive_median": 32.0,
+    "days_inactive_std": 6.238322424070967,
+    "off_hours_ratio_median": 0.16666666666666666,
+    "off_hours_ratio_std": 0.25
+  },
+  "Coordinator|Support": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5719582155957412,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 17.882290563277227,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.3047132195997253
+  },
+  "Developer|Compliance": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.927960727138337,
+    "days_inactive_median": 22.5,
+    "days_inactive_std": 18.82810012978884,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3270334741766848
+  },
+  "Developer|Engineering": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.251599961271247,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 16.83818964562022,
+    "off_hours_ratio_median": 0.2,
+    "off_hours_ratio_std": 0.2854813979702829
+  },
+  "Developer|Executive": {
+    "system_count_median": 1.0,
+    "system_count_std": 0.5773502691896257,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 24.172987679087857,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.2886751345948129
+  },
+  "Developer|Finance": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5470401847829724,
+    "days_inactive_median": 34.0,
+    "days_inactive_std": 16.992449303538717,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2738900157741073
+  },
+  "Developer|HR": {
+    "system_count_median": 1.0,
+    "system_count_std": 0.5773502691896257,
+    "days_inactive_median": 32.0,
+    "days_inactive_std": 14.6401275039985,
+    "off_hours_ratio_median": 0.4,
+    "off_hours_ratio_std": 0.2645751311064591
+  },
+  "Developer|IT": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.0,
+    "days_inactive_median": 26.0,
+    "days_inactive_std": 15.169629100898398,
+    "off_hours_ratio_median": 0.16666666666666666,
+    "off_hours_ratio_std": 0.338320534868526
+  },
+  "Developer|Legal": {
+    "system_count_median": 2.5,
+    "system_count_std": 1.2043875831929896,
+    "days_inactive_median": 37.0,
+    "days_inactive_std": 13.35668742245243,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.30913295976519034
+  },
+  "Developer|Marketing": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.8366600265340756,
+    "days_inactive_median": 31.0,
+    "days_inactive_std": 11.135528725660043,
+    "off_hours_ratio_median": 0.0,
+    "off_hours_ratio_std": 0.16244657241348273
+  },
+  "Developer|Operations": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.118033988749895,
+    "days_inactive_median": 27.0,
+    "days_inactive_std": 15.861063436394588,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2890325497497035
+  },
+  "Developer|Sales": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.6296975113482328,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 17.31771422002487,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.34680165737696234
+  },
+  "Developer|Security": {
+    "system_count_median": 2.0,
+    "system_count_std": 3.2145502536643185,
+    "days_inactive_median": 24.0,
+    "days_inactive_std": 24.63736998950984,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.09622504486493764
+  },
+  "Developer|Support": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5719582155957412,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 17.882290563277227,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.3047132195997253
+  },
+  "Director|Compliance": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.0,
+    "days_inactive_median": 32.0,
+    "days_inactive_std": 26.159765544311234,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.1734721666221777
+  },
+  "Director|Executive": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5776599725577716,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.785819499319548,
+    "off_hours_ratio_median": 0.41666666666666663,
+    "off_hours_ratio_std": 0.33771163038773966
+  },
+  "Director|Finance": {
+    "system_count_median": 2.5,
+    "system_count_std": 1.2909944487358056,
+    "days_inactive_median": 31.5,
+    "days_inactive_std": 21.67179426505029,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2041241452319315
+  },
+  "Director|HR": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.3486439781165913,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.845794641436456,
+    "off_hours_ratio_median": 0.45,
+    "off_hours_ratio_std": 0.3172755080164833
+  },
+  "Director|IT": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.0,
+    "days_inactive_median": 26.0,
+    "days_inactive_std": 15.169629100898398,
+    "off_hours_ratio_median": 0.16666666666666666,
+    "off_hours_ratio_std": 0.338320534868526
+  },
+  "Director|Legal": {
+    "system_count_median": 2.5,
+    "system_count_std": 1.2043875831929896,
+    "days_inactive_median": 37.0,
+    "days_inactive_std": 13.35668742245243,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.30913295976519034
+  },
+  "Director|Marketing": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.3641757986990157,
+    "days_inactive_median": 33.0,
+    "days_inactive_std": 15.033701976624092,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2762294874377162
+  },
+  "Director|Operations": {
+    "system_count_median": 1.0,
+    "system_count_std": 0.5773502691896257,
+    "days_inactive_median": 25.0,
+    "days_inactive_std": 21.571586249817916,
+    "off_hours_ratio_median": 0.0,
+    "off_hours_ratio_std": 0.0
+  },
+  "Director|Sales": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.6296975113482328,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 17.31771422002487,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.34680165737696234
+  },
+  "Director|Security": {
+    "system_count_median": 1.0,
+    "system_count_std": 2.23606797749979,
+    "days_inactive_median": 48.0,
+    "days_inactive_std": 12.872451204024818,
+    "off_hours_ratio_median": 0.0,
+    "off_hours_ratio_std": 0.34769079494414123
+  },
+  "Director|Support": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5719582155957412,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 17.882290563277227,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.3047132195997253
+  },
+  "Engineer|Compliance": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.3038404810405297,
+    "days_inactive_median": 5.0,
+    "days_inactive_std": 8.34865258589672,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.34156502553198664
+  },
+  "Engineer|Engineering": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.983192080250175,
+    "days_inactive_median": 30.5,
+    "days_inactive_std": 15.564917817536546,
+    "off_hours_ratio_median": 0.125,
+    "off_hours_ratio_std": 0.22453655975512465
+  },
+  "Engineer|Executive": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5776599725577716,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.785819499319548,
+    "off_hours_ratio_median": 0.41666666666666663,
+    "off_hours_ratio_std": 0.33771163038773966
+  },
+  "Engineer|Finance": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5470401847829724,
+    "days_inactive_median": 34.0,
+    "days_inactive_std": 16.992449303538717,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2738900157741073
+  },
+  "Engineer|HR": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.3486439781165913,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.845794641436456,
+    "off_hours_ratio_median": 0.45,
+    "off_hours_ratio_std": 0.3172755080164833
+  },
+  "Engineer|IT": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.0,
+    "days_inactive_median": 26.0,
+    "days_inactive_std": 15.169629100898398,
+    "off_hours_ratio_median": 0.16666666666666666,
+    "off_hours_ratio_std": 0.338320534868526
+  },
+  "Engineer|Legal": {
+    "system_count_median": 2.5,
+    "system_count_std": 1.2043875831929896,
+    "days_inactive_median": 37.0,
+    "days_inactive_std": 13.35668742245243,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.30913295976519034
+  },
+  "Engineer|Marketing": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.3641757986990157,
+    "days_inactive_median": 33.0,
+    "days_inactive_std": 15.033701976624092,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2762294874377162
+  },
+  "Engineer|Sales": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.5,
+    "days_inactive_median": 34.5,
+    "days_inactive_std": 18.714967272212903,
+    "off_hours_ratio_median": 0.125,
+    "off_hours_ratio_std": 0.23935677693908453
+  },
+  "Engineer|Security": {
+    "system_count_median": 1.0,
+    "system_count_std": 1.7130311749794902,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 18.367194414094964,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3130595349153794
+  },
+  "Engineer|Support": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5719582155957412,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 17.882290563277227,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.3047132195997253
+  },
+  "Executive|Compliance": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.927960727138337,
+    "days_inactive_median": 22.5,
+    "days_inactive_std": 18.82810012978884,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3270334741766848
+  },
+  "Executive|Engineering": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.251599961271247,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 16.83818964562022,
+    "off_hours_ratio_median": 0.2,
+    "off_hours_ratio_std": 0.2854813979702829
+  },
+  "Executive|HR": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.5773502691896257,
+    "days_inactive_median": 48.0,
+    "days_inactive_std": 13.79613472438325,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.3469443332443554
+  },
+  "Executive|IT": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.0,
+    "days_inactive_median": 26.0,
+    "days_inactive_std": 15.169629100898398,
+    "off_hours_ratio_median": 0.16666666666666666,
+    "off_hours_ratio_std": 0.338320534868526
+  },
+  "Executive|Marketing": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.5,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 12.120918557051139,
+    "off_hours_ratio_median": 0.1,
+    "off_hours_ratio_std": 0.180710403685012
+  },
+  "Executive|Operations": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.0690449676496976,
+    "days_inactive_median": 42.0,
+    "days_inactive_std": 18.875532159007182,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.28336834517570775
+  },
+  "Executive|Sales": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.6296975113482328,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 17.31771422002487,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.34680165737696234
+  },
+  "Executive|Security": {
+    "system_count_median": 1.0,
+    "system_count_std": 0.5773502691896257,
+    "days_inactive_median": 45.0,
+    "days_inactive_std": 16.09347693943108,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.5
+  },
+  "Lead|Compliance": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.140175425099138,
+    "days_inactive_median": 44.0,
+    "days_inactive_std": 15.491933384829668,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.22360679774997896
+  },
+  "Lead|Engineering": {
+    "system_count_median": 1.0,
+    "system_count_std": 0.5773502691896257,
+    "days_inactive_median": 37.0,
+    "days_inactive_std": 27.49545416973504,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.2143033502442879
+  },
+  "Lead|Executive": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5776599725577716,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.785819499319548,
+    "off_hours_ratio_median": 0.41666666666666663,
+    "off_hours_ratio_std": 0.33771163038773966
+  },
+  "Lead|Finance": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5470401847829724,
+    "days_inactive_median": 34.0,
+    "days_inactive_std": 16.992449303538717,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2738900157741073
+  },
+  "Lead|IT": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.0,
+    "days_inactive_median": 26.0,
+    "days_inactive_std": 15.169629100898398,
+    "off_hours_ratio_median": 0.16666666666666666,
+    "off_hours_ratio_std": 0.338320534868526
+  },
+  "Lead|Marketing": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.3641757986990157,
+    "days_inactive_median": 33.0,
+    "days_inactive_std": 15.033701976624092,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2762294874377162
+  },
+  "Lead|Operations": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.5773502691896257,
+    "days_inactive_median": 11.0,
+    "days_inactive_std": 20.305992547357377,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.20971762320196524
+  },
+  "Lead|Sales": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5275252316519468,
+    "days_inactive_median": 41.0,
+    "days_inactive_std": 20.744477176668813,
+    "off_hours_ratio_median": 0.0,
+    "off_hours_ratio_std": 0.0
+  },
+  "Lead|Security": {
+    "system_count_median": 1.0,
+    "system_count_std": 1.7130311749794902,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 18.367194414094964,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3130595349153794
+  },
+  "Lead|Support": {
+    "system_count_median": 2.0,
+    "system_count_std": 2.5099800796022267,
+    "days_inactive_median": 26.0,
+    "days_inactive_std": 14.973309587395834,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.16244657241348273
+  },
+  "Manager|Compliance": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.927960727138337,
+    "days_inactive_median": 22.5,
+    "days_inactive_std": 18.82810012978884,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3270334741766848
+  },
+  "Manager|Engineering": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.251599961271247,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 16.83818964562022,
+    "off_hours_ratio_median": 0.2,
+    "off_hours_ratio_std": 0.2854813979702829
+  },
+  "Manager|Executive": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5776599725577716,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.785819499319548,
+    "off_hours_ratio_median": 0.41666666666666663,
+    "off_hours_ratio_std": 0.33771163038773966
+  },
+  "Manager|Finance": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5470401847829724,
+    "days_inactive_median": 34.0,
+    "days_inactive_std": 16.992449303538717,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2738900157741073
+  },
+  "Manager|HR": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.1547005383792515,
+    "days_inactive_median": 41.0,
+    "days_inactive_std": 17.21433511156714,
+    "off_hours_ratio_median": 0.5,
+    "off_hours_ratio_std": 0.5
+  },
+  "Manager|IT": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.8366600265340756,
+    "days_inactive_median": 31.0,
+    "days_inactive_std": 14.656056768449009,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.4346134936801766
+  },
+  "Manager|Legal": {
+    "system_count_median": 2.5,
+    "system_count_std": 1.2043875831929896,
+    "days_inactive_median": 37.0,
+    "days_inactive_std": 13.35668742245243,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.30913295976519034
+  },
+  "Manager|Marketing": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.7320508075688772,
+    "days_inactive_median": 43.0,
+    "days_inactive_std": 12.915107432770352,
+    "off_hours_ratio_median": 0.125,
+    "off_hours_ratio_std": 0.2091650066335189
+  },
+  "Manager|Operations": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.118033988749895,
+    "days_inactive_median": 27.0,
+    "days_inactive_std": 15.861063436394588,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2890325497497035
+  },
+  "Manager|Sales": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.6296975113482328,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 17.31771422002487,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.34680165737696234
+  },
+  "Manager|Security": {
+    "system_count_median": 1.0,
+    "system_count_std": 1.7130311749794902,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 18.367194414094964,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3130595349153794
+  },
+  "Manager|Support": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5719582155957412,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 17.882290563277227,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.3047132195997253
+  },
+  "Officer|Engineering": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.251599961271247,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 16.83818964562022,
+    "off_hours_ratio_median": 0.2,
+    "off_hours_ratio_std": 0.2854813979702829
+  },
+  "Officer|Executive": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5776599725577716,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.785819499319548,
+    "off_hours_ratio_median": 0.41666666666666663,
+    "off_hours_ratio_std": 0.33771163038773966
+  },
+  "Officer|Finance": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5470401847829724,
+    "days_inactive_median": 34.0,
+    "days_inactive_std": 16.992449303538717,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2738900157741073
+  },
+  "Officer|HR": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.3486439781165913,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 16.845794641436456,
+    "off_hours_ratio_median": 0.45,
+    "off_hours_ratio_std": 0.3172755080164833
+  },
+  "Officer|Legal": {
+    "system_count_median": 2.5,
+    "system_count_std": 1.2043875831929896,
+    "days_inactive_median": 37.0,
+    "days_inactive_std": 13.35668742245243,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.30913295976519034
+  },
+  "Officer|Marketing": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.5773502691896257,
+    "days_inactive_median": 40.0,
+    "days_inactive_std": 22.479620400116488,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.09622504486493764
+  },
+  "Officer|Operations": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.118033988749895,
+    "days_inactive_median": 27.0,
+    "days_inactive_std": 15.861063436394588,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2890325497497035
+  },
+  "Officer|Sales": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.6296975113482328,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 17.31771422002487,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.34680165737696234
+  },
+  "Officer|Security": {
+    "system_count_median": 1.0,
+    "system_count_std": 1.7130311749794902,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 18.367194414094964,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3130595349153794
+  },
+  "Specialist|Compliance": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.927960727138337,
+    "days_inactive_median": 22.5,
+    "days_inactive_std": 18.82810012978884,
+    "off_hours_ratio_median": 0.3333333333333333,
+    "off_hours_ratio_std": 0.3270334741766848
+  },
+  "Specialist|Engineering": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.251599961271247,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 16.83818964562022,
+    "off_hours_ratio_median": 0.2,
+    "off_hours_ratio_std": 0.2854813979702829
+  },
+  "Specialist|Finance": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5470401847829724,
+    "days_inactive_median": 34.0,
+    "days_inactive_std": 16.992449303538717,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.2738900157741073
+  },
+  "Specialist|HR": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.5773502691896257,
+    "days_inactive_median": 56.0,
+    "days_inactive_std": 31.46956201368766,
+    "off_hours_ratio_median": 0.0,
+    "off_hours_ratio_std": 0.2886751345948129
+  },
+  "Specialist|IT": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.0,
+    "days_inactive_median": 26.0,
+    "days_inactive_std": 15.169629100898398,
+    "off_hours_ratio_median": 0.16666666666666666,
+    "off_hours_ratio_std": 0.338320534868526
+  },
+  "Specialist|Legal": {
+    "system_count_median": 2.5,
+    "system_count_std": 1.2043875831929896,
+    "days_inactive_median": 37.0,
+    "days_inactive_std": 13.35668742245243,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.30913295976519034
+  },
+  "Specialist|Operations": {
+    "system_count_median": 2.0,
+    "system_count_std": 0.0,
+    "days_inactive_median": 25.0,
+    "days_inactive_std": 15.56705923844749,
+    "off_hours_ratio_median": 0.0,
+    "off_hours_ratio_std": 0.0
+  },
+  "Specialist|Sales": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.6296975113482328,
+    "days_inactive_median": 35.0,
+    "days_inactive_std": 17.31771422002487,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.34680165737696234
+  },
+  "Specialist|Security": {
+    "system_count_median": 1.0,
+    "system_count_std": 3.4641016151377544,
+    "days_inactive_median": 29.0,
+    "days_inactive_std": 19.313207915827967,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.30138568866708537
+  },
+  "Specialist|Support": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.5719582155957412,
+    "days_inactive_median": 30.0,
+    "days_inactive_std": 17.882290563277227,
+    "off_hours_ratio_median": 0.29166666666666663,
+    "off_hours_ratio_std": 0.3047132195997253
+  },
+  "GLOBAL": {
+    "system_count_median": 2.0,
+    "system_count_std": 1.383837264325545,
+    "days_inactive_median": 31.0,
+    "days_inactive_std": 16.69019264891056,
+    "off_hours_ratio_median": 0.25,
+    "off_hours_ratio_std": 0.30505040487227203
+  }
+}

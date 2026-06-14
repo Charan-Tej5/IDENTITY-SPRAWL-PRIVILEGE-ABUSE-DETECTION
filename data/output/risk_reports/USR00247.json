@@ -1,0 +1,27 @@
+{
+  "user_id": "USR00247",
+  "username": "joshua.bernard",
+  "risk_level": "HIGH",
+  "risk_score": 60,
+  "findings": [
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "100.0% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    },
+    {
+      "finding": "SOD_VIOLATION",
+      "details": "Segregation of duties violations detected: PROD_DB_AND_SIEM_ACCESS",
+      "severity": "HIGH",
+      "recommendation": "Audit conflicting accesses and separate approval/execution privileges"
+    }
+  ],
+  "confidence": 0.93,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Security manager review required within 24 hours"
+}

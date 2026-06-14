@@ -1,0 +1,25 @@
+{
+  "user_id": "USR00240",
+  "username": "jacob.park",
+  "risk_level": "MEDIUM",
+  "risk_score": 55,
+  "findings": [
+    {
+      "finding": "PRIVILEGED_ROLE_NO_ACTIVITY",
+      "details": "Privileged role holder has not logged in for 21 days",
+      "severity": "HIGH",
+      "recommendation": "Audit necessity of administrator privileges for inactive user"
+    },
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "100.0% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    }
+  ],
+  "confidence": 0.93,
+  "suggested_actions": [
+    "No immediate action required; maintain standard monitoring"
+  ],
+  "next_escalation": "Helpdesk access control audit queue (Standard SLA: 3 days)"
+}

@@ -1,0 +1,19 @@
+{
+  "user_id": "USR00094",
+  "username": "donald.schulz",
+  "risk_level": "LOW",
+  "risk_score": 8,
+  "findings": [
+    {
+      "finding": "NO_RISK_DETECTED",
+      "details": "No outstanding access anomalies or stale identity patterns detected",
+      "severity": "LOW",
+      "recommendation": "Maintain standard security posture"
+    }
+  ],
+  "confidence": 0.86,
+  "suggested_actions": [
+    "No immediate action required; maintain standard monitoring"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

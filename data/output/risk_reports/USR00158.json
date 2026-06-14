@@ -1,0 +1,21 @@
+{
+  "user_id": "USR00158",
+  "username": "arjun.sanchez",
+  "risk_level": "LOW",
+  "risk_score": 33,
+  "findings": [
+    {
+      "finding": "CROSS_DEPT_ACCESS",
+      "details": "Accessed resource outside typical department profile",
+      "severity": "MEDIUM",
+      "recommendation": "Investigate if department role duties changed or access is unauthorized"
+    }
+  ],
+  "confidence": 0.9,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

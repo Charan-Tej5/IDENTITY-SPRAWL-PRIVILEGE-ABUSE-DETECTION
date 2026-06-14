@@ -1,0 +1,42 @@
+{
+  "user_id": "USR00187",
+  "username": "joshua.miller",
+  "risk_level": "HIGH",
+  "risk_score": 67,
+  "findings": [
+    {
+      "finding": "STALE_PRIVILEGED_ACCOUNT",
+      "details": "Privileged admin account inactive for 37 days",
+      "severity": "HIGH",
+      "recommendation": "Disable account or perform immediate access review with manager"
+    },
+    {
+      "finding": "PRIVILEGED_ROLE_NO_ACTIVITY",
+      "details": "Privileged role holder has not logged in for 37 days",
+      "severity": "HIGH",
+      "recommendation": "Audit necessity of administrator privileges for inactive user"
+    },
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "80.0% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    },
+    {
+      "finding": "SOD_VIOLATION",
+      "details": "Segregation of duties violations detected: Okta_AND_ADMIN_SYS_ACCESS",
+      "severity": "HIGH",
+      "recommendation": "Audit conflicting accesses and separate approval/execution privileges"
+    }
+  ],
+  "confidence": 0.94,
+  "suggested_actions": [
+    "Contact HR to confirm employment/contract status",
+    "If employee is inactive or terminated, revoke all systems access immediately",
+    "Disable Okta and Active Directory credentials pending review",
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Security manager review required within 24 hours"
+}

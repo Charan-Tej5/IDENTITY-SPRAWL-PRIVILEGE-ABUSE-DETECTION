@@ -1,0 +1,21 @@
+{
+  "user_id": "USR00053",
+  "username": "timothy.jo",
+  "risk_level": "MEDIUM",
+  "risk_score": 55,
+  "findings": [
+    {
+      "finding": "SOD_VIOLATION",
+      "details": "Segregation of duties violations detected: PROD_DB_AND_SIEM_ACCESS",
+      "severity": "HIGH",
+      "recommendation": "Audit conflicting accesses and separate approval/execution privileges"
+    }
+  ],
+  "confidence": 0.93,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Helpdesk access control audit queue (Standard SLA: 3 days)"
+}

@@ -1,0 +1,27 @@
+{
+  "user_id": "USR00262",
+  "username": "aditya.mishra",
+  "risk_level": "MEDIUM",
+  "risk_score": 58,
+  "findings": [
+    {
+      "finding": "OVER_PRIVILEGED",
+      "details": "User has access to 5 systems (median for role is 2.0)",
+      "severity": "MEDIUM",
+      "recommendation": "Revoke unused systems and implement least privilege access"
+    },
+    {
+      "finding": "SOD_VIOLATION",
+      "details": "Segregation of duties violations detected: PROD_DB_AND_SIEM_ACCESS, AWS_IAM_AND_SIEM_ACCESS",
+      "severity": "HIGH",
+      "recommendation": "Audit conflicting accesses and separate approval/execution privileges"
+    }
+  ],
+  "confidence": 0.93,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Helpdesk access control audit queue (Standard SLA: 3 days)"
+}

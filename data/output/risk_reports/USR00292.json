@@ -1,0 +1,33 @@
+{
+  "user_id": "USR00292",
+  "username": "edward.esposito",
+  "risk_level": "CRITICAL",
+  "risk_score": 82,
+  "findings": [
+    {
+      "finding": "OVER_PRIVILEGED",
+      "details": "User has access to 7 systems (median for role is 2.0)",
+      "severity": "MEDIUM",
+      "recommendation": "Revoke unused systems and implement least privilege access"
+    },
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "100.0% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    },
+    {
+      "finding": "SOD_VIOLATION",
+      "details": "Segregation of duties violations detected: Azure_AD_AND_SIEM_ACCESS, Okta_AND_ADMIN_SYS_ACCESS",
+      "severity": "HIGH",
+      "recommendation": "Audit conflicting accesses and separate approval/execution privileges"
+    }
+  ],
+  "confidence": 0.96,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Immediate Security Incident Response Team (SIRT) escalation and temporary account lock"
+}

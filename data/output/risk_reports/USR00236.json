@@ -1,0 +1,31 @@
+{
+  "user_id": "USR00236",
+  "username": "harsh.connor",
+  "risk_level": "LOW",
+  "risk_score": 20,
+  "findings": [
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "33.3% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    },
+    {
+      "finding": "CSUITE_ROLE_EXCEPTION",
+      "details": "User is executive leadership (Director) \u2014 broad access patterns are expected",
+      "severity": "INFORMATIONAL",
+      "recommendation": "Confirm active employment status and verify administrative bounds periodically"
+    },
+    {
+      "finding": "SERVICE_ACCOUNT_EXEMPTION",
+      "details": "Automated service account \u2014 exempt from standard human inactivity and login-hours checks",
+      "severity": "INFORMATIONAL",
+      "recommendation": "Verify that API/service access matches the designated integration scope"
+    }
+  ],
+  "confidence": 0.88,
+  "suggested_actions": [
+    "No immediate action required; maintain standard monitoring"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

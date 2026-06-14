@@ -1,0 +1,33 @@
+{
+  "user_id": "USR00277",
+  "username": "nicholas.schulz",
+  "risk_level": "HIGH",
+  "risk_score": 63,
+  "findings": [
+    {
+      "finding": "OVER_PRIVILEGED",
+      "details": "User has access to 4 systems (median for role is 2.0)",
+      "severity": "MEDIUM",
+      "recommendation": "Revoke unused systems and implement least privilege access"
+    },
+    {
+      "finding": "PRIVILEGED_ROLE_NO_ACTIVITY",
+      "details": "Privileged role holder has not logged in for 16 days",
+      "severity": "HIGH",
+      "recommendation": "Audit necessity of administrator privileges for inactive user"
+    },
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "50.0% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    }
+  ],
+  "confidence": 0.94,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Security manager review required within 24 hours"
+}

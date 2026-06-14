@@ -1,0 +1,19 @@
+{
+  "user_id": "USR00034",
+  "username": "harsh.jones",
+  "risk_level": "LOW",
+  "risk_score": 0,
+  "findings": [
+    {
+      "finding": "SERVICE_ACCOUNT_EXEMPTION",
+      "details": "Automated service account \u2014 exempt from standard human inactivity and login-hours checks",
+      "severity": "INFORMATIONAL",
+      "recommendation": "Verify that API/service access matches the designated integration scope"
+    }
+  ],
+  "confidence": 0.85,
+  "suggested_actions": [
+    "No immediate action required; maintain standard monitoring"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

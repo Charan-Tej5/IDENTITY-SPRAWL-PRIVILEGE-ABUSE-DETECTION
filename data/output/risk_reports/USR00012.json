@@ -1,0 +1,33 @@
+{
+  "user_id": "USR00012",
+  "username": "vikram.white",
+  "risk_level": "LOW",
+  "risk_score": 25,
+  "findings": [
+    {
+      "finding": "SOD_VIOLATION",
+      "details": "Segregation of duties violations detected: Azure_AD_AND_SIEM_ACCESS",
+      "severity": "HIGH",
+      "recommendation": "Audit conflicting accesses and separate approval/execution privileges"
+    },
+    {
+      "finding": "CSUITE_ROLE_EXCEPTION",
+      "details": "User is executive leadership (Director) \u2014 broad access patterns are expected",
+      "severity": "INFORMATIONAL",
+      "recommendation": "Confirm active employment status and verify administrative bounds periodically"
+    },
+    {
+      "finding": "SERVICE_ACCOUNT_EXEMPTION",
+      "details": "Automated service account \u2014 exempt from standard human inactivity and login-hours checks",
+      "severity": "INFORMATIONAL",
+      "recommendation": "Verify that API/service access matches the designated integration scope"
+    }
+  ],
+  "confidence": 0.89,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

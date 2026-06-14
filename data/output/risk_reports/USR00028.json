@@ -1,0 +1,27 @@
+{
+  "user_id": "USR00028",
+  "username": "paul.singh",
+  "risk_level": "MEDIUM",
+  "risk_score": 57,
+  "findings": [
+    {
+      "finding": "OVER_PRIVILEGED",
+      "details": "User has access to 6 systems (median for role is 2.0)",
+      "severity": "MEDIUM",
+      "recommendation": "Revoke unused systems and implement least privilege access"
+    },
+    {
+      "finding": "PRIVILEGED_ROLE_NO_ACTIVITY",
+      "details": "Privileged role holder has not logged in for 28 days",
+      "severity": "HIGH",
+      "recommendation": "Audit necessity of administrator privileges for inactive user"
+    }
+  ],
+  "confidence": 0.93,
+  "suggested_actions": [
+    "Audit role-based permissions against job description requirements",
+    "Remove unnecessary systems from access scope",
+    "Implement Just-in-Time (JIT) access for administrative tools"
+  ],
+  "next_escalation": "Helpdesk access control audit queue (Standard SLA: 3 days)"
+}

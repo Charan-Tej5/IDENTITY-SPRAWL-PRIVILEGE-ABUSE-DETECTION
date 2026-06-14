@@ -1,0 +1,19 @@
+{
+  "user_id": "USR00045",
+  "username": "stephen.kumar",
+  "risk_level": "LOW",
+  "risk_score": 17,
+  "findings": [
+    {
+      "finding": "AFTER_HOURS_PATTERN",
+      "details": "50.0% of events occurred outside normal business hours",
+      "severity": "MEDIUM",
+      "recommendation": "Review after-hours activity logs to verify legitimacy"
+    }
+  ],
+  "confidence": 0.87,
+  "suggested_actions": [
+    "No immediate action required; maintain standard monitoring"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}

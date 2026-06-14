@@ -1,0 +1,19 @@
+{
+  "user_id": "USR00070",
+  "username": "jeffrey.chen",
+  "risk_level": "LOW",
+  "risk_score": 35,
+  "findings": [
+    {
+      "finding": "PRIVILEGED_ROLE_NO_ACTIVITY",
+      "details": "Privileged role holder has not logged in for 19 days",
+      "severity": "HIGH",
+      "recommendation": "Audit necessity of administrator privileges for inactive user"
+    }
+  ],
+  "confidence": 0.9,
+  "suggested_actions": [
+    "No immediate action required; maintain standard monitoring"
+  ],
+  "next_escalation": "Standard automated quarterly review"
+}
